@@ -1,0 +1,243 @@
+@font-face {
+  font-family: 'TT Ricordi Nobili';
+  src: url('./fonts/TTRicordiNobili.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Garet-Book';
+  src: url('./fonts/Garet-Book.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Garet-Book', system-ui, sans-serif;
+  color: #7a4900;
+  background-color: #e0e1d2;
+  text-transform: uppercase;  
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 0;
+
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+.sun-top {
+    position: absolute;
+    top: -14rem;
+    left: 22rem;
+}
+
+.ibiza-text {
+    position: absolute;
+    top: 38rem;
+    left: 22rem;
+}
+
+.hero h1 {
+    font-family: 'TT Ricordi Nobili', serif;
+    font-weight: 400;     
+    margin: 0;
+    font-size: 7rem;
+    line-height: 0.5;
+    letter-spacing: 0.05em;
+    transform: rotate(-90deg);
+    transform-origin: left top;
+    position: absolute;
+    left: 0;
+    top: 0;
+    white-space: nowrap;
+}
+
+.hero h2 {
+    font-family: 'TT Ricordi Nobili', serif;
+    font-weight: 400;      
+    margin: 0;
+    font-size: 5.4rem;
+    line-height: 1;
+    letter-spacing: 0.005em;
+    transform: rotate(-90deg);
+    transform-origin: left top;
+    position: absolute;
+    left: 5rem;
+    top: 0;
+    white-space: nowrap;
+}
+
+.hero-left img {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+}
+
+.intro {    
+    display: flex;
+    gap: 0;
+    align-items: flex-start;
+}
+
+.intro-left {
+    flex: 1;
+}
+
+.intro-right {
+    flex: 1;
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+}
+
+.intro-right > div {
+    max-width: 400px;
+    text-align: left;
+}
+
+.intro-right p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.intro-right p:last-of-type {
+    margin-bottom: 2rem;
+}
+
+.divider-section {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 0;
+}
+
+.divider {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+}
+
+.itinerary {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 4rem 6rem;
+    align-items: center;
+}
+
+.itinerary > div {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
+    max-width: 800px;
+}
+
+.itinerary img {  
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.itinerary h2 {
+    font-size: 2rem;
+}
+
+.day1, .day2, .day3, .day4, .day5 {
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;  
+    text-align: center;
+    padding: 6rem 2rem;
+}
+
+.sun-bottom {
+    width: 180px;
+    opacity: 0.9;
+}
+
+.footer h2 {
+    font-size: 3rem;
+}
+
+@media (max-width: 900px) {
+  .hero, 
+  .intro{
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem 2rem;
+  }
+
+  .hero-left img {
+    width: 150px;
+  }
+
+  .hero-right {
+    justify-content: center;
+  }
+
+  .hero-right img {
+    max-width: 100%;
+  }
+
+  .intro-left {
+    padding-right: 0;
+  }
+
+  .intro-left {
+    font-size: 4rem;
+  }
+
+  .intro-left h2 {
+    font-size: 2.5rem;
+  }
+
+  .itinerary {
+    padding: 3rem 2rem;
+  }
+
+  .itinerary > div {
+    flex-direction: column;
+    text-align: center;}
+}
+
+
