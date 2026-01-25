@@ -14,20 +14,21 @@ function App() {
   return (
     <main>
       {/* HERO */}
-      <section className="hero">
-        <div className="hero-left"> 
-         <div className="sun-top">                 
-            <img src={sun} alt="" />
+      <section className='first-page'>
+        <section className="hero">
+          <div className="hero-left"> 
+          <div className="sun-top">                 
+              <img src={sun} alt="" />
+            </div>
+            <div className="ibiza-text">
+              <h1>Ibiza 2026</h1>
+              <h2>Buddy Moon</h2>
+            </div>
           </div>
-          <div className="ibiza-text">
-            <h1>Ibiza 2026</h1>
-            <h2>Buddy Moon</h2>
+          <div className="hero-right">
+            <img src={heroPool} alt="Hotel Malaquita" />
           </div>
-        </div>
-        <div className="hero-right">
-          <img src={heroPool} alt="Hotel Malaquita" />
-        </div>
-      </section>
+        </section>
 
       {/* INTRO */}
       <section className="intro">
@@ -44,21 +45,61 @@ function App() {
           </div>
         </div>
       </section>
+      </section>
 
       {/* DIVIDER */}
       <section className="divider-section">
-        <div>
-          <img src={dividerMountain} alt="" className="divider" />
-        </div>
+        <div><img src={dividerMountain} alt="" className="divider-img" /></div>
+        <div className="divider-text"><p>A rough draft, to excite you...</p></div>
+        <div><p>4-DAY WEEKEND</p></div>
       </section>
 
       {/* ITINERARY */}
-      <section className="itinerary">
-        <div><img src={day1} alt="" /><h2>Day 1</h2></div>
-        <div><img src={day2} alt="" /><h2>Day 2</h2></div>
-        <div><img src={day3} alt="" /><h2>Day 3</h2></div>
-        <div><img src={day4} alt="" /><h2>Day 4</h2></div>
-        <div><img src={day5} alt="" /><h2>Day 5</h2></div>
+      <section className="itinerary" style={{ backgroundColor: "yellow" }}>
+        <section className="itinerary-header">
+          <div><p><strong>FLIGHT #:</strong> YOU DECIDE!</p></div>
+          <div><p><strong>HOTEL ADDRESS:</strong><u> Carrer del Mestral 3, s'Argamassa</u></p></div>
+          <div><p><strong>ARRIVAL:</strong> May 14, 2026</p></div>
+          <div><p><strong>DEPARTURE:</strong> May 18, 2026</p></div>
+        </section>
+
+        <section className="itinerary-days">
+          <div><img src={day1} alt="" /><strong>Day 1:ARRIVAL & WELCOME DRINKS</strong></div>
+          <div><strong>Morning:</strong></div>
+          <div>Get your cute bum on a plane to the white isle. Don't forget sunscreen!</div>  
+          <div><strong>Afternoon:</strong></div>
+          <div>Check-in to your room then meet us for drinks at Malaquita Hotel in Santa Eularia.</div>
+          <div><strong>Evening:</strong></div>
+          <div><img src={day2} alt="" /><strong>Day 2</strong></div>
+          <div>We'll either find a place that hosts us all or make a list of recommended restaurants nearby.</div>
+          <div><strong>Morning:</strong></div>
+          <div>Morning yoga with Sara Nory to ground ourselves and make space for lots of new impressions and interactions.</div>
+          <div><strong>Afternoon:</strong></div>
+          <div>Free time to explore the island. Either serene beaches in the north or vibrant beach clubs in the south, or maybe some strolling in Ibiza Town.</div>
+          <div><strong>Evening:</strong></div>
+          <div>Farm-to-table dinner at Juntos house (TBD) and some late nite dancing for those who feel inclined.</div>
+          <div><img src={day3} alt="" /><strong>Day 3: TBD FORMENTERA</strong></div>
+           <div><strong>Morning:</strong></div>
+           <div>Fuel up! We have a long day ahead...</div>
+          <div><strong>Afternoon:</strong></div>
+          <div>Time to explore Formentera by boat and enjoy a late lunch by the ocean. This is one of the most beautiful beaches in the world - feed your soul.</div>
+          <div><strong>Evening:</strong></div>
+          <div>We'll do a lighter dinner near Santa Eularia. Dancing optional!</div>
+          <div><img src={day4} alt="" /><strong>Day : HIPPY MARKET, COVA SANTA DAY PARTY</strong></div>
+          <div><strong>Morning:</strong></div>
+          <div>A morning hike for those who crave some nature or perhaps a Primal Moves session for the brave.</div>
+          <div><strong>Afternoon:</strong></div>
+          <div>Hippy Market at Las Dahlias. Time to dress your inner moon child!</div>
+          <div><strong>Evening:</strong></div>
+          <div>WooMoon at Cova Santa: witchy chants and shamanic drums to expand your mind and move your limbs.</div>
+          <div><img src={day5} alt="" /><strong>Day 5: DEPARTURE OR CIRCO LOCO FOR THE LOCA PEOPLE</strong></div>
+          <div><strong>Morning:</strong></div>
+          <div>Savor your last breakfast in the sun, pack up yourself + your stuff and don't forget your tan!</div>
+          <div><strong>Afternoon:</strong></div>
+          <div>We will fly out at noon...</div>
+          <div><strong>Evening:</strong></div>
+          <div>... but if you decide to stay a day or two, you better go to Circo Loco.</div>
+        </section>
       </section>
 
       {/* FOOTER */}
