@@ -48,20 +48,23 @@ function App() {
       </section>
 
       {/* DIVIDER */}
-      <section className="divider-section">
+      <section className="second-page">
         <div><img src={dividerMountain} alt="" className="divider-img" /></div>
         <div className="divider-text"><p>A rough draft, to excite you...</p></div>
         <div><p>4-DAY WEEKEND</p></div>
       </section>
-
       {/* ITINERARY */}
-      <section className="itinerary" style={{ backgroundColor: "yellow" }}>
-        <section className="itinerary-header">
-          <div><p><strong>FLIGHT #:</strong> YOU DECIDE!</p></div>
-          <div><p><strong>HOTEL ADDRESS:</strong><u> Carrer del Mestral 3, s'Argamassa</u></p></div>
-          <div><p><strong>ARRIVAL:</strong> May 14, 2026</p></div>
-          <div><p><strong>DEPARTURE:</strong> May 18, 2026</p></div>
+       <section className="itinerary-header">
+          <div className="itinerary-header-left">
+            <p><strong>FLIGHT #:</strong> YOU DECIDE!</p>
+            <p><strong>ARRIVAL:</strong> May 14, 2026</p>
+          </div>
+          <div className="itinerary-header-right">
+            <p><strong>HOTEL ADDRESS:</strong><u> Carrer del Mestral 3, s'Argamassa</u></p>
+            <p><strong>DEPARTURE:</strong> May 18, 2026</p>
+          </div>
         </section>
+      <section className="itinerary" style={{ backgroundColor: "yellow" }}>
 
         <section className="itinerary-days">
           <div><img src={day1} alt="" /><strong>Day 1:ARRIVAL & WELCOME DRINKS</strong></div>

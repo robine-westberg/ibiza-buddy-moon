@@ -30,7 +30,6 @@ body {
 }
 
 main {
-    max-width: 1200px;
     margin: 0 auto;
     padding: 0;
 }
@@ -57,21 +56,21 @@ main {
 
 .sun-top {
     position: absolute;
-    top: -14rem;
-    left: 22rem;
+    top: -15rem;
+    left: 28rem;
 }
 
 .ibiza-text {
     position: absolute;
-    top: 38rem;
-    left: 22rem;
+    top: 26rem;
+    left: 28rem;
 }
 
 .hero h1 {
     font-family: 'TT Ricordi Nobili', serif;
     font-weight: 400;     
     margin: 0;
-    font-size: 7rem;
+    font-size: 5.5rem;
     line-height: 0.5;
     letter-spacing: 0.05em;
     transform: rotate(-90deg);
@@ -86,14 +85,14 @@ main {
     font-family: 'TT Ricordi Nobili', serif;
     font-weight: 400;      
     margin: 0;
-    font-size: 5.4rem;
+    font-size: 4.5rem;
     line-height: 1;
     letter-spacing: 0.005em;
     transform: rotate(-90deg);
     transform-origin: left top;
     position: absolute;
-    left: 5rem;
-    top: 0;
+    left: 3rem;
+    top: -0.1rem;
     white-space: nowrap;
 }
 
@@ -107,6 +106,7 @@ main {
   display: flex;
   justify-content: left;
   align-items: center;
+  margin-top: 2rem;
 }
 
 .hero-right img {
@@ -147,7 +147,7 @@ main {
     margin-bottom: 2rem;
 }
 
-.divider-section {
+.second-page {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -157,7 +157,7 @@ main {
     min-height: 400px;
 }
 
-.divider-section > div:first-child {
+.second-page > div:first-child {
     position: absolute;
     top: 0;
     left: 0;
@@ -170,9 +170,12 @@ main {
 
 .divider-img {
     width: 100%;
-    max-width: 700px;
+    max-width: 800px;
+    max-height: 95%;
     display: block;
     opacity: 0.6;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
 }
 
 .divider-text {
@@ -191,33 +194,46 @@ main {
     width: 390px;
 }
 
-.divider-section > div:last-child {
+.second-page > div:last-child {
     position: relative;
     z-index: 1;
     text-align: center;
 }
 
-.divider-section > div:last-child p {
+.second-page > div:last-child p {
     font-family: 'Roca Font', system-ui, sans-serif;
     font-size: 1.4rem;
     font-weight: bold;
     margin: 0;
 }
 
+.itinerary-header {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+    padding: 2rem;
+}
+
+.itinerary-header-left {
+    flex: 1;
+    text-align: left;
+}
+
+.itinerary-header-right {
+    flex: 1;
+    text-align: left;
+    margin-left: -10rem;
+}
+
 .itinerary {
     display: flex;
     flex-direction: column;
-    gap: 3rem;
-    padding: 4rem 6rem;
+    gap: 1rem;
+    padding: 2rem;
     align-items: center;
-}
-
-.itinerary > div {
-    display: flex;
-    align-items: center;
-    gap: 3rem;
-    width: 100%;
-    max-width: 800px;
 }
 
 .itinerary img {  
@@ -229,6 +245,7 @@ main {
 }
 
 .itinerary h2 {
+    font-weight: bolder;
     font-size: 2rem;
 }
 
