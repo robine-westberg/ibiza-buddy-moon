@@ -1,2 +1,9 @@
-# React built app 
-# ibiza-buddy-moon-2026
+# Ibiza Buddy Moon
+
+A website I built for a friend. Built with React and Vite.
+
+## Run locally
+```bash
+npm install
+npm run dev
+```
